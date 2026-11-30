@@ -81,7 +81,7 @@ Wait ~2 min for roles to propagate (403 errors = still propagating).
 
 ## Step 7. Configure + install the app
 ```bash
-cd ~/github_projs/azure-ai-lab
+cd ~/github_projs/cloud-practice/azure-ai-lab
 cat > .env <<EOF
 AZURE_OPENAI_ENDPOINT=https://aoai$SUF.openai.azure.com
 AZURE_SEARCH_ENDPOINT=https://srch$SUF.search.windows.net
@@ -153,7 +153,7 @@ Run once per shell. Pick the path you used:
 export AZURE_CONFIG_DIR=$HOME/.azure-wsl
 
 # Path 1: Terraform created everything (suffix + RG come from outputs)
-cd ~/github_projs/azure-ai-lab/infra
+cd ~/github_projs/cloud-practice/azure-ai-lab/infra
 export SUF=$(terraform output -raw suffix)
 export RG=$(terraform output -raw resource_group)
 cd ..
