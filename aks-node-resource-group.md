@@ -27,7 +27,7 @@
 ## Step 1. Find and list it
 ```bash
 export AZURE_CONFIG_DIR=$HOME/.azure-wsl
-cd ~/github_projs/azure-ai-lab/infra
+cd ~/github_projs/cloud-practice/azure-ai-lab/infra
 RG=$(terraform output -raw resource_group)
 AKS=$(terraform output -raw aks_name)
 NODE_RG=$(az aks show -g $RG -n $AKS --query nodeResourceGroup -o tsv)
