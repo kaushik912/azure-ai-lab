@@ -21,4 +21,4 @@ curl -N -X POST localhost:8000/ask/stream -H 'content-type: application/json' -d
 - [ ] Retry loop in graph on low rerank score
 - [x] P3: ACR push + AKS deploy with Workload Identity (`k8s/deployment.yaml`), tested via port-forward
 - [ ] P4: GitHub Actions CI/CD, App Insights token-usage spans, eval set
-- [ ] Terraform/Bicep for RG, AOAI, Search, AKS, ACR
+- [x] Terraform for RG, AOAI, Search, AKS, ACR, Workload Identity + RBAC (`infra/`)
